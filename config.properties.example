@@ -1,0 +1,14 @@
+# Dropbox App Credentials
+dropbox.client.id=<your_app_key_here>
+dropbox.client.secret=<your_app_secret_here>
+
+# OAuth2 Configuration
+dropbox.redirect.uri=http://localhost:8080/callback
+dropbox.scopes=team_info.read members.read team_data.member
+
+# API Configuration
+dropbox.api.timeout=30000
+dropbox.api.retry.count=3
+
+# Logging Configuration
+logging.level=INFO
